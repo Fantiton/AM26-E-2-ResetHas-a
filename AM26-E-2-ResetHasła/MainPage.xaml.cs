@@ -9,7 +9,7 @@
             MessageAreaLabel.Text = "06074142069";
         }
 
-        private void ConfirmButtonClicked(EventArgs e, object sender)
+        private void ConfirmButton_Clicked(object sender, EventArgs e)
         {
             string email = EmailEntry.Text;
             string password = PasswordEntry.Text;
@@ -34,3 +34,34 @@
         }
     }
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//Mango mango 67, i do pieca 😋

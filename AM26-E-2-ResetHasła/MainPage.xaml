@@ -2,7 +2,6 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="AM26_E_2_ResetHasła.MainPage">
-
     <ScrollView>
         <VerticalStackLayout
             Padding="30,0"
@@ -11,7 +10,9 @@
             WidthRequest="540"
             HeightRequest="960">
             <Label Text="Rejestruj konto"
-                   BackgroundColor="Cyan">
+                   BackgroundColor="#008080"
+                   TextColor="white"
+                   FontSize="Large">
                 
             </Label>
             <Label Text="Podaj e-mail:">
@@ -36,7 +37,7 @@
             </Entry>
             <Button x:Name="ConfirmButton"
                     Text="ZATWIERDŹ"
-                    Clicked="ConfirmButtonClicked">
+                    Clicked="ConfirmButton_Clicked">
                 
             </Button>
             <Label x:Name="MessageAreaLabel">
